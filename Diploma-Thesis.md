@@ -13,3 +13,6 @@
 #Free
 ## Title: Variant storage optimization
 
+#Free2:
+## Distributed compressed BAM
+* Cargo, Deez, (check tools from S. Deorowicz group). 
