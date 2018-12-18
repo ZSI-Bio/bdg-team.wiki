@@ -1,0 +1,1 @@
+[https://www.totylkoteoria.pl/2018/12/geny-genetyka.html](https://www.totylkoteoria.pl/2018/12/geny-genetyka.html)
