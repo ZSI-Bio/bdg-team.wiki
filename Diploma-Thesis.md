@@ -1,11 +1,10 @@
 # M. Wasiak (inz)
 ## Title: BAM QC visualization 
-[#1] (/ZSI-Bio/bdg-sequila-qc/issues/8)
-* Apache superset integration
+* 
 
 # M. Foks (mgr)
 ## Title: Coverage storage
-* 
+* [Carbon data](/ZSI-Bio/bdg-sequila-qc/issues/8)
 
 # A. Dackiewicz (mgr)
 ## Title: Distributed pileup and genotype quality analysis
