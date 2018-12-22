@@ -16,3 +16,7 @@
 #Free2:
 ## Distributed compressed BAM
 * Cargo, Deez, (check tools from S. Deorowicz group). 
+
+#Free3:
+## Distributed 2D interval join using Rtree
+* Generalize the idea of 1D interval joins in SeQuiLa
