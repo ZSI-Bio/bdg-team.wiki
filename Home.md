@@ -2,5 +2,5 @@ Welcome to the bdg-team wiki!
 
 
 Onboarding:
-* [Create accounts](accounts)
+* [Configure accounts and access to cluster](accounts)
 * [Introduction to the subject](Quick-start-to-Bioinfo)
