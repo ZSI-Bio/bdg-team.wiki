@@ -10,18 +10,18 @@
 ## Title: Distributed pileup and genotype quality analysis
 * 
 
-#Free1:
+# Free1:
 ## Title: Variant storage optimization
 
-#Free2:
+# Free2:
 ## Distributed compressed BAM
 * Cargo, Deez, (check tools from S. Deorowicz group). 
 
-#Free3:
+# Free3:
 ## Distributed 2D interval join using Rtree
 * Generalize the idea of 1D interval joins in SeQuiLa
 
-#Free4 (inz):
+# Free4 (inz):
 ## dbplyr - support for Hive
 * Extension of dbplyr R library to support Hive
 
