@@ -4,5 +4,5 @@ Intro, po polsku
 Kurs online Genomika
 * [https://www.futurelearn.com/courses/whole-genome-sequencing](https://www.futurelearn.com/courses/whole-genome-sequencing)
 
-Kurs online Spark/Scala
-* [https://www.udemy.com/apache-spark-and-scala/](https://www.udemy.com/apache-spark-and-scala/)
+Big Data
+* [https://www.youtube.com/watch?v=AZovvBgRLIY](https://www.youtube.com/watch?v=AZovvBgRLIY)
