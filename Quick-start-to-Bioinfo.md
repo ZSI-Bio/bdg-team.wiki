@@ -6,5 +6,5 @@ Genomika
 * [https://www.futurelearn.com/courses/whole-genome-sequencing](https://www.futurelearn.com/courses/whole-genome-sequencing)
 
 Big Data
-* [https://www.youtube.com/watch?v=AZovvBgRLIY](https://www.youtube.com/watch?v=AZovvBgRLIY)
+* [Cloudera: Apache Hadoop & Big Data 101](https://www.youtube.com/watch?v=AZovvBgRLIY)
 
