@@ -1,7 +1,7 @@
 Intro, po polsku
 
 Genomika
-* [Krotkie tekst "Geny i genetyka" - PL](https://www.totylkoteoria.pl/2018/12/geny-genetyka.html)
+* [Krotki tekst "Geny i genetyka" - PL](https://www.totylkoteoria.pl/2018/12/geny-genetyka.html)
 * [Illumina film "Sequencing by Synthesis" - EN](https://www.youtube.com/watch?v=fCd6B5HRaZ8)
 * [Kurs bezplatny "Whole Genome Sequencing" - EN](https://www.futurelearn.com/courses/whole-genome-sequencing)
 
