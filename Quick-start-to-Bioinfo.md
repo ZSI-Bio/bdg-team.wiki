@@ -7,4 +7,5 @@ Genomika
 
 Big Data
 * [Cloudera: Apache Hadoop & Big Data 101](https://www.youtube.com/watch?v=AZovvBgRLIY)
+* [Seria prezentacji ze studiow podyplomowych Big Data](https://drive.google.com/drive/folders/1JIUqirn4TkWDn2vqe4bHBWv4zONq0AV7?usp=sharing)
 
