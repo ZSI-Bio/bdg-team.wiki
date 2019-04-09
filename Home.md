@@ -4,8 +4,6 @@
 1. [Configure accounts and access to cluster](accounts)
 1. [Introduction to the Genomics / Big Data](Quick-start-to-Bioinfo)
 
-## Pomysly na prace
+## Current status:
 
-1. Pipeline RNASeq w Airflow. (~projekt MBI) 
-1. Analiza roznicowa danych z RNASeq cd.
-1. Security w Ignite.
+* [Thesis list](https://docs.google.com/spreadsheets/d/1X2UaLE9HGb6W1lCPw24aFcvqxMNkiS4L3j93bqDfoMk/edit?usp=sharing)
