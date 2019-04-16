@@ -8,5 +8,6 @@ Genomika
 
 Big Data
 * [Krotki film "Apache Hadoop & Big Data 101" - EN](https://www.youtube.com/watch?v=AZovvBgRLIY)
+* [Kurs Udemy platny - EN ](https://www.udemy.com/learn-big-data-the-hadoop-ecosystem-masterclass/)
 
 
