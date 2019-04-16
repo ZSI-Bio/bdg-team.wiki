@@ -8,5 +8,5 @@ Genomika
 
 Big Data
 * [Krotki film "Apache Hadoop & Big Data 101" - EN](https://www.youtube.com/watch?v=AZovvBgRLIY)
-* [Seria prezentacji ze studiow podyplomowych Big Data - PL](https://drive.google.com/drive/folders/1UMsM5JW-NKJfsld5Imrlc95_uwImTkMG?usp=sharing)
+
 
